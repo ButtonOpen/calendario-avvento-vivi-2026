@@ -1,0 +1,89 @@
+body {
+  background-color: #7C2023;
+  text-align: center;
+}
+
+body {
+  --stripe-color1: #f7f7f7;
+  --stripe-color2: #005928;
+  --stripe-width: 1.8rem;
+  --bg-color: #7C2023;
+
+  min-height: 100dvh;
+  margin: 0;
+
+  border-image-source: repeating-linear-gradient(
+    142deg,
+    var(--stripe-color1) 0px 30px,
+    transparent 30px 50px,
+    var(--stripe-color2) 50px 80px,
+    transparent 80px 100px
+  );
+  border-image-slice: 40;
+  border-image-width: var(--stripe-width);
+
+  background-color: var(--bg-color);
+}
+
+/* Titoli */
+h1 {
+  color: #f7f7f7;
+}
+h3 {
+  color: #f7f7f7;
+  font-style: italic;
+}
+p {
+  color: #f7f7f7;
+}
+img {
+  width: 60%;
+  margin: 20 auto;
+}
+
+.button {
+  border: #fdde69;
+  border-radius: 3px;
+  color: #fdde69;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  background-color: #386641;
+
+  /* Text */
+    font-size: px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.button:hover {
+  border: #fdde69;
+  border-radius: 3px;
+  color: #fdde69;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  background-color: #5F8A46;
+}
+
+.button-day-passed {background-color: #04AA6D;}
+.button-today {background-color: #fdde69;}
+.button-today:hover {
+    background-color: #04AA6D;
+    color: white;
+}
+
+
+

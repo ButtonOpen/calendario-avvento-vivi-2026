@@ -1,0 +1,253 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #7C2023;
+    
+}
+
+body {
+  --stripe-color1: #f7f7f7;
+  --stripe-color2: #005928;
+  --stripe-width: 2.4rem;
+  --bg-color: #7C2023;
+
+  height: 100dvh;
+  margin: 0;
+
+  border-image-source: repeating-linear-gradient(
+    142deg,
+    var(--stripe-color1) 0px 30px,
+    transparent 30px 50px,
+    var(--stripe-color2) 50px 80px,
+    transparent 80px 100px
+  );
+  border-image-slice: 40;
+  border-image-width: var(--stripe-width);
+
+  background-color: var(--bg-color);
+}
+
+/* Titoli */
+h1 {
+  font-size: 40px;
+  color: #f7f7f7;
+}
+h3 {
+  font-size: 20px;
+  color: #f7f7f7;
+  font-style: italic;
+}
+
+hr {
+    width: 500px;
+}
+
+
+#board {
+    width: 450px;
+    height: 450px;
+
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+
+    background-color: #f7f7f7;
+    border: 5px solid black;
+    box-shadow: 0 0 10px #f7f7f7;
+}
+
+
+#errors {
+    font-size: 30px;
+    color: #fdde69;
+    font-weight: bold;
+    transition-duration: 0.6s;
+}
+
+.tile {
+    width: 48px; 
+    height: 48px;
+    border: 1px solid lightgray;
+
+    /* Text */
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#digits {
+    width: 500px;
+    height: 50px;
+
+    margin: 0 auto;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.number {
+    width: 44px; 
+    height: 44px;
+    border: 1px solid black;
+    margin: 4px;
+    background-color: #f7f7f7;
+    transition-duration: 0.3s;
+
+    /* Text */
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.number:hover {
+    background-color: #5F8A46;
+    color: #fdde69;
+    box-shadow:0 4px 8px 0 #fdde69
+}
+
+.number-selected {
+    background-color: #386641;
+    outline-style:solid;
+    color: #fdde69;
+    border: #fdde69;
+    box-shadow: 0 0 4px 8px 0 #fdde69;
+}
+
+.number-choosen {
+    color: #fdde69;
+}
+
+.tile-start {
+    background-color: whitesmoke;
+}
+.tile-answer {
+    background-color: whitesmoke;
+    color: #411feb;
+}
+
+.horizontal-line {
+    border-bottom: 1px solid black;
+}
+
+.vertical-line {
+    border-right: 1px solid black;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: #fefefe;
+  margin: 15% auto; /* 15% from the top and centered */
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%; /* Could be more or less, depending on screen size */
+}
+
+/* The Close Button */
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button {
+  border: #fdde69;
+  border-radius: 3px;
+  color: #fdde69;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  background-color: #606060;
+
+  /* Text */
+    font-size: px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+.button-completato {
+  border: #fdde69;
+  border-radius: 3px;
+  color: #fdde69;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  background-color: #386641;
+
+  /* Text */
+    font-size: px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.button:hover {
+  border: #fdde69;
+  border-radius: 3px;
+  color: #fdde69;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  background-color: #bcbcbc;
+}
+
+.button-completato:hover {
+  border: #fdde69;
+  border-radius: 3px;
+  color: #fdde69;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  background-color: #5F8A46;
+}
